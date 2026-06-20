@@ -1,0 +1,310 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Marlon Sumayang Jr | Web Developer Portfolio</title>
+  <meta name="description" content="Portfolio of Juan Dela Cruz, aspiring web developer.">
+
+  <!-- Google Fonts: Poppins (headings), Inter (body) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Poppins:wght@500;600;700&family=Inter:wght@400;500;600&display=swap">
+
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  
+  <header class="navbar" id="navbar">
+    <div class="nav-inner">
+      <a href="#home" class="nav-logo">Marlon Sumayang Jr <span class="dot">.</span>Dev</a>
+
+      <nav class="nav-links" id="navLinks">
+        <ul>
+          <li><a href="#home" class="nav-link active" data-section="home">Home</a></li>
+          <li><a href="#about" class="nav-link" data-section="about">About</a></li>
+          <li><a href="#skills" class="nav-link" data-section="skills">Skills</a></li>
+          <li><a href="#projects" class="nav-link" data-section="projects">Projects</a></li>
+          <li><a href="#gallery" class="nav-link" data-section="gallery">Gallery</a></li>
+          <li><a href="#contact" class="nav-link" data-section="contact">Contact</a></li>
+        </ul>
+      </nav>
+
+      <button id="navToggle" class="nav-burger" aria-label="Open menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  
+  <section id="home" class="hero">
+    <div class="hero-content">
+      <div class="hero-text">
+        <p class="eyebrow fade-up">Welcome to my portfolio</p>
+        <h1 class="hero-name fade-up">Marlon J. Sumayang Jr.</h1>
+        <h2 class="hero-title fade-up">Aspiring Full Stack Developer</h2>
+        <p class="hero-intro fade-up">
+          Hello! I am Marlon J. Sumayang Jr., an aspiring full stack developer. For now, I enjoy the frontend development of simple, clean
+          websites and I'm always learning something new about HTML, CSS, and JavaScript.
+        </p>
+        <div class="hero-buttons fade-up">
+          <a href="#projects" class="btn btn-primary">View Projects</a>
+          <a href="#contact" class="btn btn-outline">Contact Me</a>
+        </div>
+      </div>
+
+      <div class="hero-visual fade-up">
+        <div class="profile-frame">
+          <img src="marlon.png" alt="Photo of Marlon J. Sumayang Jr." class="profile-pic">
+        </div>
+      </div>
+    </div>
+  </section>
+
+  
+  <section id="about" class="section about-section">
+    <div class="section-head reveal">
+      <h2 class="section-title">About Me</h2>
+    </div>
+
+    <div class="about-grid">
+      <div class="about-card reveal">
+        <h3>Personal Background</h3>
+        <p>I'm 21 years old, currently based in Quezon City, Philippines. I'm naturally curious about gaming and developement of technology, which has led me to explore
+          how things work, and which what first pulled me toward computers and, eventually, code.</p>
+      </div>
+
+      <div class="about-card reveal">
+        <h3>Educational Background</h3>
+        <p>I'm a 3rd year student in the Bachelor of Science in Computer Science program in Polytechnic University of the Philippines, where I've been learning the foundations
+          of web development — HTML, CSS, and JavaScript — through hands-on class projects like this one.</p>
+      </div>
+
+      <div class="about-card reveal">
+        <h3>Hobbies &amp; Interests</h3>
+        <ul class="bullet-list">
+          <li>Playing video games</li>
+          <li>Being active at physical sports</li>
+          <li>Watching dev tutorials online</li>
+          <li>Watching movies</li>
+        </ul>
+      </div>
+
+      <div class="about-card reveal">
+        <h3>Goals &amp; Ambitions</h3>
+        <ol class="number-list">
+          <li>Finish my degree with strong grades and a good GPA</li>
+          <li>Get comfortable building full websites independently</li>
+          <li>Land an internship as a junior web developer</li>
+          <li>Build a long-term career in technology and make money out of it, someday</li>
+        </ol>
+      </div>
+    </div>
+  </section>
+
+  
+  <section id="skills" class="section skills-section">
+    <div class="section-head reveal">
+      <h2 class="section-title">Skills</h2>
+    </div>
+
+    <div class="skills-grid">
+      <div class="skills-card reveal">
+        <h3>Technical Skills</h3>
+
+        <div class="skill-bar" data-percent="90">
+          <div class="skill-bar-top">
+            <span>HTML</span><span class="skill-percent">0%</span>
+          </div>
+          <div class="skill-track"><div class="skill-fill"></div></div>
+        </div>
+
+        <div class="skill-bar" data-percent="75">
+          <div class="skill-bar-top">
+            <span>CSS</span><span class="skill-percent">0%</span>
+          </div>
+          <div class="skill-track"><div class="skill-fill"></div></div>
+        </div>
+
+        <div class="skill-bar" data-percent="55">
+          <div class="skill-bar-top">
+            <span>JavaScript</span><span class="skill-percent">0%</span>
+          </div>
+          <div class="skill-track"><div class="skill-fill"></div></div>
+        </div>
+
+        <div class="skill-bar" data-percent="50">
+          <div class="skill-bar-top">
+            <span>Responsive Design</span><span class="skill-percent">0%</span>
+          </div>
+          <div class="skill-track"><div class="skill-fill"></div></div>
+        </div>
+      </div>
+
+      
+      <div class="skills-card reveal">
+        <h3>Soft Skills</h3>
+
+        <div class="skill-bar" data-percent="90">
+          <div class="skill-bar-top">
+            <span>Communication</span><span class="skill-percent">0%</span>
+          </div>
+          <div class="skill-track"><div class="skill-fill"></div></div>
+        </div>
+
+        <div class="skill-bar" data-percent="85">
+          <div class="skill-bar-top">
+            <span>Leadership</span><span class="skill-percent">0%</span>
+          </div>
+          <div class="skill-track"><div class="skill-fill"></div></div>
+        </div>
+
+        <div class="skill-bar" data-percent="95">
+          <div class="skill-bar-top">
+            <span>Problem Solving</span><span class="skill-percent">0%</span>
+          </div>
+          <div class="skill-track"><div class="skill-fill"></div></div>
+        </div>
+
+        <div class="skill-bar" data-percent="88">
+          <div class="skill-bar-top">
+            <span>Teamwork</span><span class="skill-percent">0%</span>
+          </div>
+          <div class="skill-track"><div class="skill-fill"></div></div>
+        </div>
+
+        <div class="skill-bar" data-percent="80">
+          <div class="skill-bar-top">
+            <span>Adaptability</span><span class="skill-percent">0%</span>
+          </div>
+          <div class="skill-track"><div class="skill-fill"></div></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  
+  <section id="projects" class="section projects-section">
+    <div class="section-head reveal">
+      <h2 class="section-title">Projects</h2>
+    </div>
+
+    <div class="projects-grid">
+      <article class="project-card reveal">
+        <div class="project-image">
+          <img src="gamedev.png" alt="Screenshot of game development with AI integration">
+          <div class="project-overlay">
+            <span>View Details</span>
+          </div>
+        </div>
+        <div class="project-body">
+          <h3>Game Development with AI integration</h3>
+          <p>My first project combining game development with artificial intelligence features.</p>
+          <div class="tech-tags">
+            <span>HTML</span><span>CSS</span><span>JavaScript</span><span>Python</span><span>RenPy</span>
+          </div>
+        </div>
+      </article>
+
+      <article class="project-card reveal">
+        <div class="project-image">
+          <img src="crud.png" alt="Screenshot of a simple CRUD web app with database in PHP and MySQL">
+          <div class="project-overlay">
+            <span>View Details</span>
+          </div>
+        </div>
+        <div class="project-body">
+          <h3>Student Record Management System </h3>
+          <p>A small interactive app where users can add, complete, and delete student records, used to practice DOM manipulation.</p>
+          <div class="tech-tags">
+            <span>HTML</span><span>CSS</span><span>JavaScript</span><span>PHP</span><span>MySQL</span>
+          </div>
+        </div>
+      </article>
+
+      <article class="project-card reveal">
+        <div class="project-image">
+          <img src="urbanAI.png" alt="Screenshot of a project in Artificial Intelligence class, showing the use of deep learning to classify sounds in a noisy environment">
+          <div class="project-overlay">
+            <span>View Details</span>
+          </div>
+        </div>
+        <div class="project-body">
+          <h3>Artificial Intelligence Project</h3>
+          <p>A project from my Artificial Intelligence class, demonstrating the use of deep learning to classify sounds in a noisy environment.</p>
+          <div class="tech-tags">
+            <span>Python</span><span>TensorFlow</span><span>NumPy</span>
+          </div>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  
+  <section id="gallery" class="section gallery-section">
+    <div class="section-head reveal">
+      <h2 class="section-title">Gallery</h2>
+    </div>
+
+    <div class="gallery-grid">
+      <figure class="gallery-item reveal">
+        <img src="cute1.JPG" alt="Mobile Legends Tournament representing CCIS">
+        <figcaption>Tournament Photo</figcaption>
+      </figure>
+      <figure class="gallery-item reveal">
+        <img src="painting.jpg" alt="Personal sketch artwork">
+        <figcaption>Sketch made during free time</figcaption>
+      </figure>
+      <figure class="gallery-item reveal">
+        <img src="cobol.png" alt="Sample program output">
+        <figcaption>COBOL Sample program output</figcaption>
+      </figure>
+      <figure class="gallery-item reveal">
+        <img src="softeng.png" alt="Software Engineering Prototyping">
+        <figcaption>Software Engineering Prototyping</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  
+  <section id="contact" class="section contact-section">
+    <div class="section-head reveal">
+      <h2 class="section-title">Contact Me</h2>
+    </div>
+
+    <div class="contact-wrap reveal">
+      <form id="contactForm" class="contact-form" novalidate>
+        <div class="form-group">
+          <label for="name">Name</label>
+          <input type="text" id="name" name="name" placeholder="Your full name">
+          <span class="form-error" id="nameError"></span>
+        </div>
+
+        <div class="form-group">
+          <label for="email">Email Address</label>
+          <input type="email" id="email" name="email" placeholder="you@example.com">
+          <span class="form-error" id="emailError"></span>
+        </div>
+
+        <div class="form-group">
+          <label for="message">Message</label>
+          <textarea id="message" name="message" rows="5" placeholder="Tell me a bit about why you're reaching out..."></textarea>
+          <span class="form-error" id="messageError"></span>
+        </div>
+
+        <button type="submit" class="btn btn-primary btn-full">Submit</button>
+      </form>
+    </div>
+  </section>
+
+  
+  <footer class="site-footer">
+    <p>&copy; 2026 Marlon J. Sumayang Jr. All Rights Reserved.</p>
+  </footer>
+
+  
+  <button id="scrollTopBtn" aria-label="Scroll back to top">&uarr;</button>
+
+  <script src="script.js"></script>
+</body>
+</html>
